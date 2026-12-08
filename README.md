@@ -1,7 +1,7 @@
 
-# VicinusLabs
-
-**Infrastructure · Automation · Experimentation**
+<p align="center">
+  <img src="./assets/banner.png" alt="VicinusLabs – Infrastructure, Automation & Experimentation" width="100%">
+</p>
 
 ## About me
 
